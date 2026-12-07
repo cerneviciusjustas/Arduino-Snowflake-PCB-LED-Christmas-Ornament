@@ -169,8 +169,8 @@ Since the bootloader is already burned:
 
 ## 4. Important Notes
 
-- Keep the external 16 MHz crystal connected.
-- The selected clock configuration must match the microcontroller's fuse settings.
+- Keep the external 16 MHz crystal selected.
+- The selected clock configuration must match the microcontroller's fuse settings (16 MHz crystal selected).
 - MiniCore board selection does not automatically rewrite fuse settings or replace the existing bootloader.
 
 **That's it!** Arduino IDE is now configured to program the ATmega328PB using MiniCore.
