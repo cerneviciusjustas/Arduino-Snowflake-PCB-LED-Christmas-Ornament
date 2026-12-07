@@ -1,6 +1,8 @@
 # Arduino-Snowflake-PCB-LED-Christmas-Ornament
+
 Arduino-compatible LED snowflake PCB ornament with programmable Christmas light effects.
-https://www.tindie.com/products/justtech/arduino-snowflake-pcb-led-christmas-ornament/
+
+**Product page:** https://www.tindie.com/products/justtech/arduino-snowflake-pcb-led-christmas-ornament/
 
 ## What is it?
 
@@ -101,3 +103,74 @@ The selected animation mode is saved automatically.
 Your selected brightness, color mode, and animation mode are automatically saved in non-volatile memory.
 
 When you turn the snowflake off and switch it on again, your previously selected settings are restored.
+
+---
+
+# Arduino IDE Setup & Programming
+
+The snowflake uses an **ATmega328PB** microcontroller and is compatible with the Arduino development environment through the MiniCore board package.
+
+### Hardware Configuration
+
+- **Microcontroller:** ATmega328PB
+- **Bootloader:** Already burned (ATmega328PB version)
+- **Clock:** External 16 MHz crystal
+- **Programming:** USB-to-UART through the onboard USB-to-UART converter
+
+## 1. Install MiniCore
+
+1. Open Arduino IDE.
+2. Go to **File → Preferences**.
+3. Under **Additional Boards Manager URLs**, add the following URL:
+
+   ```text
+   https://mcudude.github.io/MiniCore/package_MCUdude_MiniCore_index.json
+   ```
+
+4. Click **OK**.
+5. Open **Tools → Board → Boards Manager**.
+6. Search for `MiniCore`.
+7. Install **MiniCore by MCUdude**.
+
+## 2. Configure the Board
+
+Go to:
+
+**Tools → Board → MiniCore → ATmega328**
+
+Configure the following settings:
+
+### Arduino IDE Settings
+
+| Setting | Selection |
+|---|---|
+| Board | ATmega328 |
+| Variant | **328PB** |
+| Clock | **External 16 MHz** |
+| Bootloader | **Yes (UART0)** |
+| BOD | BOD 2.7V |
+| EEPROM | EEPROM retained |
+| Compiler LTO | LTO enabled |
+| Port | Your snowflake's USB-to-UART COM port |
+
+> **Important:** Make sure to select `328PB`, not `328P` or `328PA`.
+
+## 3. Upload a Program
+
+Since the bootloader is already burned:
+
+1. Connect the snowflake to your computer using a USB cable.
+2. Select the correct COM port under **Tools → Port**.
+3. Make sure the bootloader setting is **Yes (UART0)**, matching the existing bootloader.
+4. Open your Arduino sketch.
+5. Click the normal **Upload** button.
+
+> **Note:** Do not select **Burn Bootloader**. The bootloader is already installed.
+
+## 4. Important Notes
+
+- Keep the external 16 MHz crystal connected.
+- The selected clock configuration must match the microcontroller's fuse settings.
+- MiniCore board selection does not automatically rewrite fuse settings or replace the existing bootloader.
+
+**That's it!** Arduino IDE is now configured to program the ATmega328PB using MiniCore.
