@@ -2,7 +2,11 @@
 
 Arduino-compatible LED snowflake PCB ornament with programmable Christmas light effects.
 
-**Product page:** https://www.tindie.com/products/justtech/arduino-snowflake-pcb-led-christmas-ornament/
+**Product page:** 
+
+https://www.tindie.com/products/justtech/arduino-snowflake-pcb-led-christmas-ornament/
+
+https://www.etsy.com/listing/4612550520/programmable-christmas-pcb-snowflake-toy
 
 ## What is it?
 
