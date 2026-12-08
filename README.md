@@ -108,6 +108,20 @@ When you turn the snowflake off and switch it on again, your previously selected
 
 # Arduino IDE Setup & Programming
 
+### Installing Required Arduino Library
+
+Before uploading the project, you need to install the **Adafruit NeoPixel** library.
+
+1. Open **Arduino IDE**.
+2. Go to **Sketch → Include Library → Manage Libraries...**.
+3. In the Library Manager search box, type `Adafruit NeoPixel`.
+4. Find **Adafruit NeoPixel by Adafruit** and click **Install**.
+5. Wait for the installation to complete.
+
+Alternatively, you can download the library directly from the [Adafruit NeoPixel GitHub repository](https://github.com/adafruit/Adafruit_NeoPixel).
+
+### Add ATMEGA328PB support
+
 The snowflake uses an **ATmega328PB** microcontroller and is compatible with the Arduino development environment through the MiniCore board package.
 
 ### Hardware Configuration
